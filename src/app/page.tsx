@@ -10,6 +10,7 @@ import { Fleet } from "@/components/sections/Fleet";
 import { Hero } from "@/components/sections/Hero";
 import { Moments } from "@/components/sections/Moments";
 import { Nightlife } from "@/components/sections/Nightlife";
+import { Review } from "@/components/sections/Review";
 import { Tours } from "@/components/sections/Tours";
 import { WhyChoose } from "@/components/sections/WhyChoose";
 
@@ -35,6 +36,7 @@ export default function HomePage() {
         </div>
         <Fleet />
         <WhyChoose />
+        <Review />
         <CallToAction />
         <Contact />
       </main>

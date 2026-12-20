@@ -57,6 +57,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: "Tour Packages", href: "#tours", section: "tours" },
   { label: "Food & Nightlife", href: "#experiences", section: "experiences" },
   { label: "Vehicle Rentals", href: "#vehicles", section: "vehicles" },
+  { label: "Reviews", href: "#reviews", section: "reviews" },
   { label: "Contact Us", href: "#contact", section: "contact" },
 ];
 
@@ -571,6 +572,76 @@ export const VEHICLES: Vehicle[] = [
       { icon: Mic, label: "PA Audio System" },
       { icon: Package, label: "Underfloor Bay" },
     ],
+  },
+];
+
+/* ---------- Guest reviews ---------- */
+export type Rating = 1 | 2 | 3 | 4 | 5;
+
+export interface Review {
+  id: string;
+  name: string;
+  /** Where the guest travelled from, e.g. "London, UK". */
+  origin: string;
+  /** Which service they booked — shown as a tag. */
+  trip: string;
+  rating: Rating;
+  text: string;
+}
+
+/**
+ * SAMPLE CONTENT — replace with real, verifiable customer reviews (with the
+ * guests' permission) before going live. Publishing invented reviews is
+ * misleading to customers and breaches consumer-protection rules.
+ */
+export const REVIEWS: Review[] = [
+  {
+    id: "sample-1",
+    name: "Sample Guest",
+    origin: "London, UK",
+    trip: "Cape Coast Tour",
+    rating: 5,
+    text: "Placeholder review text. Replace with a real guest's words about their Cape Coast Castle and Kakum canopy walk experience.",
+  },
+  {
+    id: "sample-2",
+    name: "Sample Guest",
+    origin: "Atlanta, USA",
+    trip: "Airport Pickup",
+    rating: 5,
+    text: "Placeholder review text. Replace with a real guest's words about their airport arrival and transfer.",
+  },
+  {
+    id: "sample-3",
+    name: "Sample Guest",
+    origin: "Kumasi, Ghana",
+    trip: "Minibus Charter",
+    rating: 5,
+    text: "Placeholder review text. Replace with a real guest's words about a group charter or event transport.",
+  },
+  {
+    id: "sample-4",
+    name: "Sample Guest",
+    origin: "Toronto, Canada",
+    trip: "Akosombo Day Trip",
+    rating: 5,
+    text: "Placeholder review text. Replace with a real guest's words about their Akosombo or Volta excursion.",
+  },
+  {
+    id: "sample-5",
+    name: "Sample Guest",
+    origin: "Berlin, Germany",
+    trip: "Food & Nightlife",
+    rating: 4,
+    text: "Placeholder review text. Replace with a real guest's words about the Accra food and nightlife experience.",
+  },
+  {
+    id: "sample-6",
+    name: "Sample Guest",
+    origin: "Lagos, Nigeria",
+    trip: "SUV Rental",
+    rating: 5,
+    text: "Placeholder review text. Replace with a real guest's words about a self-planned trip with a rented vehicle and chauffeur.",
   },
 ];
 
