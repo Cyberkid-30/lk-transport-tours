@@ -3,4 +3,5 @@ node_modules
 out
 *.tsbuildinfo
 .env*.local
-.env.example
+.env
+.claude/
